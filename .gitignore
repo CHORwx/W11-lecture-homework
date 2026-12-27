@@ -1,11 +1,3 @@
-# Compiled Java class files
-*.class
-bin/
-out/
-target/
-build/
-
-# Package Files
 *.jar
 *.war
 *.nar
@@ -14,7 +6,6 @@ build/
 *.tar.gz
 *.rar
 
-# IDE / Editor files
 .vscode/
 .idea/
 *.iml
@@ -24,8 +15,6 @@ build/
 .classpath
 .settings/
 
-# OS generated files
 .DS_Store
 Thumbs.db
 desktop.ini
-
